@@ -448,9 +448,6 @@ Example: Bicep or Terraform provisions the Azure platform. A bundle deploys the 
 
 **Are Asset Bundles the same as declarative pipelines?** No. Bundles deploy the pipeline definition; the pipeline engine executes data transformations.
 
-## 23. Interview-ready answer
-
-In an Azure Databricks data engineering project, I would use Databricks Asset Bundles to implement CI/CD across Dev, Test and Prod. I would maintain pipeline code and resource definitions in GitHub and use databricks.yml to define targets and environment-specific variables. Developers would work in feature branches and create pull requests for review and automated checks. Once changes are merged into main, GitHub Actions would authenticate with a Databricks service principal using workload identity federation, validate and deploy the bundle to Test, and execute the job to verify the deployment. After testing and production approval, the same commit would be deployed to Prod using its separate workspace, catalog, schema and run identity. This removes manual job configuration and makes the release process repeatable, traceable and easier to maintain.
 
 ## 24. Official references
 
